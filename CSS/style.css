@@ -1,0 +1,278 @@
+body{
+    background-color: #F5F0E8;
+    font-family: serif;
+}
+h1{
+    text-align: center;
+}
+
+.navbar-wrapper {
+ position: sticky;
+ top: 16px;
+ z-index: 100;
+ display: flex;
+ justify-content: center;
+ padding: 0 16px;
+}
+.navbar ul {
+ display: flex;
+ align-items: center;
+ list-style: none;
+ gap: 24px;
+ padding: 12px 32px;
+ background-color: #E8DFD0;
+ backdrop-filter: blur(12px);
+ border: 1px solid #A67C52;
+ border-radius: 50px;
+ box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+.navbar a {
+ color: #292524;
+ text-decoration: none;
+ font-size: 14px;
+ transition: color 0.25s ease;
+}
+.navbar a:hover {
+ color:#292524;
+}
+.profile{
+    width: 200;
+    height: 200;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.aboutme{
+ display: flex;
+ align-items: center;
+ gap: 36px;
+ padding: 36px;
+ text-align: left;
+ 
+ font-size: 15px;
+ margin-top: 14px;
+ line-height: 1.7;
+}
+
+.contact-form {
+ max-width: 580px;
+ margin: 0 auto;
+ display: flex;
+ flex-direction: column;
+ gap: 16px;
+}
+.contact-form input,
+.contact-form textarea {
+ width: 100%;
+ padding: 16px 20px;
+ color :#292524;
+ background-color:  #E8DFD0;
+ border: 1px solid  #A67C52;
+ border-radius: 14px;
+ font-family: inherit;
+ font-size: 14px;
+ outline: none;
+ transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+ border-color: rgba(99, 102, 241, 0.6);
+ box-shadow: 0 0 12px rgba(99, 102, 241, 0.25);
+}
+.contact-form button {
+ padding: 14px 32px;
+ background-color:  #E8DFD0;
+ color:#292524;
+ font-weight: 600;
+ border: 1px solid  #A67C52;
+ border-radius: 50px;
+ cursor: pointer;
+ transition: all 0.3s ease;
+ align-self: center;
+ min-width: 180px;
+}
+.contact-form button:hover {
+ background-color:  #E8DFD0;
+ border-color: rgba(255, 255, 255, 0.3);
+ transform: translateY(-2px);
+}
+
+.html{
+ width: 3cm;
+ height: 3cm;
+ 
+
+}
+.html1{
+display: flex;
+ align-items: center;
+ gap: 36px;
+ padding: 36px;
+ text-align: left;
+ 
+ font-size: 15px;
+ margin-top: 14px;
+ line-height: 1.7;
+}
+.css{
+ width:3cm;
+ height: 3cm;
+ 
+ 
+}
+.css1{
+ display: flex;
+ align-items: center;
+ gap: 36px;
+ padding: 36px;
+ text-align: left;
+ 
+ font-size: 15px;
+ margin-top: 14px;
+ line-height: 1.7;
+}
+.js{
+ width:3cm;
+ height: 3cm;
+ 
+ 
+}
+.js1{
+ display: flex;
+ align-items: center;
+ gap: 36px;
+ padding: 36px;
+ text-align: left;
+ 
+ font-size: 15px;
+ margin-top: 14px;
+ line-height: 1.7;
+}
+.figma{
+ width:3cm;
+ height: 3cm;
+ 
+ 
+}
+.figma1{
+ display: flex;
+ align-items: center;
+ gap: 36px;
+ padding: 36px;
+ text-align: left;
+ 
+ font-size: 15px;
+ margin-top: 14px;
+ line-height: 1.7;
+}
+.canva{
+ width:3cm;
+ height: 3cm;
+ 
+ 
+}
+.canva1{
+ display: flex;
+ align-items: center;
+ gap: 36px;
+ padding: 36px;
+ text-align: left;
+ 
+ font-size: 15px;
+ margin-top: 14px;
+ line-height: 1.7;
+}
+.sert1{
+ display: flex;
+ align-items: center;
+ gap: 36px;
+ padding: 36px;
+ text-align: left;
+ font-size: larger;
+
+}
+.sert11{
+ width:10cm;
+ height: 10cm;
+
+}
+.sert2{
+ display: flex;
+ align-items: center;
+ gap: 36px;
+ padding: 36px;
+ text-align: left;
+ font-size: larger;
+
+}
+.sert22{
+ width:10cm;
+ height: 10cm;
+
+}
+.sert3{
+ display: flex;
+ align-items: center;
+ gap: 36px;
+ padding: 36px;
+ text-align: left;
+ font-size:larger ;
+
+}
+.sert33{
+ width:10cm;
+ height: 10cm;
+
+}
+.Star-Up{
+ display: flex;
+ align-items: center;
+ gap: 36px;
+ padding: 36px;
+ text-align: left;
+ font-size:larger ;
+
+}
+.Star-Up1{
+ width:10cm;
+ height: 5cm;
+
+}
+.Front-End{
+ display: flex;
+ align-items: center;
+ gap: 36px;
+ padding: 36px;
+ text-align: left;
+ font-size:larger ;
+
+}
+.front-end1{
+ width:10cm;
+ height: 5cm;
+
+}
+.RevoU{
+ display: flex;
+ align-items: center;
+ gap: 36px;
+ padding: 36px;
+ text-align: left;
+ font-size:larger ;
+
+}
+.RevoU1{
+ width:10cm;
+ height: 5cm;
+
+}
+
+.webinq{
+ display: flex;
+ align-items: center;
+ gap: 36px;
+ padding: 36px;
+ text-align: left;
+ font-size:larger ;
+
+}
